@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rasa Nusantara</title>           
+    <!-- link css -->
+     <link rel="stylesheet" href="css/style-global.css">
+     <link rel="stylesheet" href="css/style.css">
+    <!-- feather icons .com -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script> 
+    
+    <style>
+:root {
+    --color-c:#fc9c1e;
+    --color-a: #488555;
+    --background: #f8f9fa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+/* header section */
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    margin: 10px 0 0 0;
+    height: 100vh;
+    background: url(image/rasa_nusantara.png)center/ cover;
+}
+
+/* body web */
+        #makanan {
+            background-color: var;
+            background: #ffffff;
+            display: flex;
+            flex-direction: column;
+            justify-content: justify;
+            align-items: justify;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .card h1 {
+            background: var(--color-c);
+            padding: 40px 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            color: #fff;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .card p{
+            background: var(--color-c);
+            padding: 40px 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            color: #fff;
+            margin: auto;
+            font-size: 1.9em;
+            /* max-width: 700px; */
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+main {
+    background: linear-gradient( var(--backgroung-1), var(--background-2));
+    color: var(--color-d);
+    text-align: center;
+    padding: 20px
+}
+.project {
+    display: flex;              /* semua box berjejer horizontal */
+    gap: 10px;                  /* jarak antar box */
+    overflow-x: auto;           /* aktifkan scroll ke kanan */
+    padding: 10px;
+    scroll-behavior: smooth;    /* biar scroll halus */
+}
+
+.card_project {
+    /* outline: olive;s */
+    text-align: left;
+    flex: 0 0 auto; /* biar lebar tetap */
+    width: 300px;
+    border: 2px solid #fce1bd;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #155724;
+    color: var(--color-d);
+    padding: 10px;
+    transition-duration: .2s;
+
+    img {
+        width: 100%;
+        height: 200px;
+        object-position: top;
+        object-fit: cover;
+    }
+    a {
+        text-decoration: none;
+        color: var(--color-c);
+    }   
+} 
+
+.card_project:hover {
+    transform: scale(1.033);
+}
+
+/* Footer */
+footer {
+    background: #488555; 
+    color: #fff; 
+    text-align: center;
+    font-size: 16px; 
+    padding: 3rem 3rem;
+
+    a {
+        display: block;
+        color: #fff;
+        text-decoration: none;
+        line-height: 25px;
+        /* margin: 0.5rem 0; */
+        /* font-weight: bold;   */
+    }
+}
+
+.grid {
+    display: flex;
+    /* gap: 10px; */
+    /* grid-template-columns: 1fr 1fr 1fr ; */
+
+    .span {
+        display: grid;
+        width: 25%;
+        margin-right: 1.5rem;
+        text-align: left;
+    }
+}
+.copyright {
+    border-top: 1px solid #888;
+    padding-top: 2rem;
+    margin-top: 2rem;
+}
+
+.call-to-action {
+            background-color: #d4edda; /* Hijau muda/pastel */
+            color: #155724; /* Teks hijau gelap */
+            padding: 40px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .call-to-action h2 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+
+        .call-to-action p {
+            font-size: 1.5em;
+            max-width: 800px;
+            margin: 0 auto;
+            max-width: 200000px;
+        }
+
+    .bg2 {
+        padding: 30px;
+        background-color: #d4edda88;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        margin-bottom: 30px;
+    }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav >
+        <a href="#" class="navbar-title">
+            <img src="nexdy.png" class="icon"   alt="icon_nexdy" width="40px" height="40px">
+            Rasa Nusantara</a>
+        <div class="navbar-nav">
+            <a href="index.html">Beranda</a>
+            <a href="layanan.html">Jelajah</a>
+            <a href="koleksi.html">Koleksi</a>
+            <a href="kontak.html">Kontak</a>
+        </div>
+        <a href="#menu" ><i data-feather="menu"></i></a>
+    </nav>
+
+
+    <header>
+        <!-- <h1>nikmati makanan dan sejarah dalam Rasa Nusantara</h1> -->
+        <!-- gambar rasa nusantara -->
+    </header>
+
+
+    <!-- Hero Section -->
+<section class="hero" style="text-align: center; padding: 60px 20px; background-color: #f8f9fa; margin-bottom: 40px;">
+    <div class="call-to-action">
+        <h1 style="font-size: 3em; color: #155724; margin-bottom: 10px; font-family: 'Arial', sans-serif;">Selamat Datang di <span style="color: #fc9c1e;">Rasa Nusantara</span></h1>
+        
+        <p style="font-size: 1.2em; color: #6c757d; max-width: 800px; margin: 0 auto 20px; line-height: 1.6;">
+            Jelajahi keajaiban kuliner Indonesia, dari Sabang sampai Merauke. Setiap hidangan menyimpan cerita budaya, rasa autentik, dan warisan leluhur yang bikin lidah bergoyang!
+        </p>
+        
+        <p style="font-size: 1.1em; color: #495057; max-width: 600px; margin: 0 auto 20px; line-height: 1.5;">
+            <strong>Tujuan website ini:</strong> Berbagi pengetahuan tentang makanan populer Indonesia, sejarahnya, dan tips menikmatinya—supaya kamu bisa merasakan keberagaman Nusantara di rumah sendiri.
+        </p>
+        <br>
+        <!-- Kalimat Persuasif -->
+        <div style="background-color: #e8f5e8; padding: 20px; border-radius: 8px; margin: 20px auto; max-width: 700px; border-left: 4px solid #155724;">
+            <h3 style="color: #155724; font-size: 1.5em; margin-bottom: 10px; font-weight: bold;">Mari Lestarikan Rasa Nusantara Bersama!</h3>
+            <p style="color: #495057; margin: 0; line-height: 1.5;">
+                Dengan mengenal dan mencintai kuliner kita, kamu tak hanya menikmati rasa autentik, tapi juga menjaga warisan budaya bangsa untuk generasi mendatang. Yuk, coba resep sederhana di rumah dan bagikan ceritamu!
+            </p>
+        </div>
+        <br>
+        <a href="#project" style="display: inline-block; padding: 12px 24px; background-color: #155724; color: white; text-decoration: none; border-radius: 5px; font-weight: bold; font-size: 1.2em;">Mulai Jelajah Kuliner Sekarang!</a>
+    </div>
+</section>
+
+<!-- makanan populer -->
+    <main id="project" class="projek">
+    <h1 style="color: #155724; font-size: 2.5em; background-color: #d4edda;">Konten Unggulan / Populer</h1>
+    <br>
+    <p style="color: #155724; font-size: 1.8em; background-color: #d4edda;"><strong>Makanan</strong></p>
+<div class="bg2">
+    <div class="project">
+        <div class="card_project">
+            <img src="image/bakso.jpg"
+            alt="Nama Makanan" width="300px" height="200px">
+            <h3>Nama Makanan</h3>
+            <P>Deskripsi singkat makanan & sejarahnya</P>
+            <br>
+            <a href="https://www.bing.com/ck/a?!&&p=ba2df26953a7fde4e907bf77c57428e8d62319e7945bfdccff087af437cee115JmltdHM9MTc1OTYyMjQwMA&ptn=3&ver=2&hsh=4&fclid=33359942-2fb6-6d86-005d-8f7b2ee26cdd&psq=bakso&u=a1aHR0cHM6Ly9pZC53aWtpcGVkaWEub3JnL3dpa2kvQmFrc28">Lihat Selengkapnya -></a>
+        </div>
+        <div class="card_project">
+            <img src="image/batagor.jpg"
+            alt="Nama Makanan" width="300px" height="200px">
+            <h3>Nama Makanan</h3>
+            <P>Deskripsi singkat makanan & sejarahnya</P>
+            <br>
+            <a href="https://www.bing.com/ck/a?!&&p=10bbaac5f0456bfde3b86c5162cb9e2c98ab665a5961a251eea518cc08708104JmltdHM9MTc1OTYyMjQwMA&ptn=3&ver=2&hsh=4&fclid=33359942-2fb6-6d86-005d-8f7b2ee26cdd&psq=batagor&u=a1aHR0cHM6Ly9pZC53aWtpcGVkaWEub3JnL3dpa2kvQmF0YWdvcg">Lihat Selengkapnya -></a>
+        </div>
+        <div class="card_project">
+            <img src="image/rawon.jpg"
+            alt="Nama Makanan" width="300px" height="200px">
+            <h3>Nama Makanan</h3>
+            <P>Deskripsi singkat makanan & sejarahnya</P>
+            <br>
+            <a href="https://www.bing.com/ck/a?!&&p=f409ef3f7470085227ff51f8a0185a65dab200b4a8a7d0a48a697894df4fe985JmltdHM9MTc1OTYyMjQwMA&ptn=3&ver=2&hsh=4&fclid=33359942-2fb6-6d86-005d-8f7b2ee26cdd&psq=rawon&u=a1aHR0cHM6Ly9pZC53aWtpcGVkaWEub3JnL3dpa2kvUmF3b24">Lihat Selengkapnya -></a>
+        </div>
+        <div class="card_project">
+            <img src="image/rendang.jpg"
+            alt="Nama Makanan" width="300px" height="200px">
+            <h3>Nama Makanan</h3>
+            <P>Deskripsi singkat makanan & sejarahnya</P>
+            <br>
+            <a href="https://www.bing.com/ck/a?!&&p=018a5de10f0e59652c038ce0678f5f1eac5e5aa0c9b108b5616e22ea6bfba22aJmltdHM9MTc1OTYyMjQwMA&ptn=3&ver=2&hsh=4&fclid=33359942-2fb6-6d86-005d-8f7b2ee26cdd&psq=rendang&u=a1aHR0cHM6Ly9pZC53aWtpcGVkaWEub3JnL3dpa2kvUmVuZGFuZw">Lihat Selengkapnya -></a>
+        </div>
+    </div>
+    </div>
+
+    <!-- tokok berjasa -->
+     <!-- makanan populer -->
+    <main id="project" class="projek">
+    <p style="color: #155724; font-size: 1.8em; background-color: #d4edda;"><strong>Tokoh</strong></p>
+<div class="bg2">
+    <div class="project">
+        <div class="card_project">
+            <img src="image/bakso.jpg"
+            alt="Nama Tokoh" width="300px" height="200px">
+            <h3>Nama Tokoh</h3>
+            <P>Deskripsi singkat makanan & sejarahnya</P>
+            <br>
+            <a href="https://www.bing.com/ck/a?!&&p=ba2df26953a7fde4e907bf77c57428e8d62319e7945bfdccff087af437cee115JmltdHM9MTc1OTYyMjQwMA&ptn=3&ver=2&hsh=4&fclid=33359942-2fb6-6d86-005d-8f7b2ee26cdd&psq=bakso&u=a1aHR0cHM6Ly9pZC53aWtpcGVkaWEub3JnL3dpa2kvQmFrc28">Lihat Selengkapnya -></a>
+        </div>
+        <div class="card_project">
+            <img src="image/batagor.jpg"
+            alt="Nama Tokoh" width="300px" height="200px">
+            <h3>Nama Tokoh</h3>
+            <P>Deskripsi singkat makanan & sejarahnya</P>
+            <br>
+            <a href="https://www.bing.com/ck/a?!&&p=10bbaac5f0456bfde3b86c5162cb9e2c98ab665a5961a251eea518cc08708104JmltdHM9MTc1OTYyMjQwMA&ptn=3&ver=2&hsh=4&fclid=33359942-2fb6-6d86-005d-8f7b2ee26cdd&psq=batagor&u=a1aHR0cHM6Ly9pZC53aWtpcGVkaWEub3JnL3dpa2kvQmF0YWdvcg">Lihat Selengkapnya -></a>
+        </div>
+        <div class="card_project">
+            <img src="image/rawon.jpg"
+            alt="Nama Tokoh" width="300px" height="200px">
+            <h3>Nama Tokoh</h3>
+            <P>Deskripsi singkat makanan & sejarahnya</P>
+            <br>
+            <a href="https://www.bing.com/ck/a?!&&p=f409ef3f7470085227ff51f8a0185a65dab200b4a8a7d0a48a697894df4fe985JmltdHM9MTc1OTYyMjQwMA&ptn=3&ver=2&hsh=4&fclid=33359942-2fb6-6d86-005d-8f7b2ee26cdd&psq=rawon&u=a1aHR0cHM6Ly9pZC53aWtpcGVkaWEub3JnL3dpa2kvUmF3b24">Lihat Selengkapnya -></a>
+        </div>
+        <div class="card_project">
+            <img src="image/rendang.jpg"
+            alt="Nama Tokoh" width="300px" height="200px">
+            <h3>Nama Tokoh</h3>
+            <P>Deskripsi singkat makanan & sejarahnya</P>
+            <br>
+            <a href="https://www.bing.com/ck/a?!&&p=018a5de10f0e59652c038ce0678f5f1eac5e5aa0c9b108b5616e22ea6bfba22aJmltdHM9MTc1OTYyMjQwMA&ptn=3&ver=2&hsh=4&fclid=33359942-2fb6-6d86-005d-8f7b2ee26cdd&psq=rendang&u=a1aHR0cHM6Ly9pZC53aWtpcGVkaWEub3JnL3dpa2kvUmVuZGFuZw">Lihat Selengkapnya -></a>
+        </div>
+    </div>
+    </div>
+
+<!-- footer -->
+<footer>
+    <div class="grid">
+
+        <!-- section -->
+        <div class="span">
+            <h2>Rasa Nusantara</h2>
+            <p>Menjelajahi kekayaan rasa dari berbagai daerah di Indonesia.</p>
+        </div>
+
+        <!-- sosial media
+        <div class="span">
+        </div> -->
+
+        <!-- Navigasi -->
+        <div class="span">
+            <h2>Navigasi</h2>
+            <a href="index.html">Beranda</a>
+            <a href="jelajah.html">Jelajah</a>
+            <a href="koleksi.html">Koleksi</a>
+            <a href="makanan.html">Makanan</a>
+            <a href="kontak.html">Kontak</a>
+        </div>
+
+        <!-- kata kata -->
+        <div class="span">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore minus aspernatur odit quas ipsum beatae tempore aliquam ullam impedit a.
+        </div>
+
+    </div>
+    <div class="copyright">
+        <p>&copy; 2025 dibuat oleh Kelompok 1.</p>
+    </div>
+</footer>
+
+<script src="js/script.js">
+    
+</script>
+</body>
+</html>
